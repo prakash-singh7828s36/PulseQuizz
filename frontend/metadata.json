@@ -1,0 +1,6 @@
+{
+  "name": "Pulse",
+  "description": "Live Audience Engagement Platform for interactive polls, quizzes, Q&A sessions, and voting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
